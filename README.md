@@ -30,6 +30,7 @@ A simple web-based note-taking application developed using Python and Flask.
 4. Open your browser:
 
    `http://127.0.0.1:5000`
+   
 
 ## Purpose
 
@@ -39,3 +40,7 @@ Developed as part of an internship program to gain practical experience in Pytho
 
 Dharsini V. S.
 Electronics and Communication Engineering
+
+## Application Screenshot
+
+![Quick Note Application](quick-note-app.png)
