@@ -48,4 +48,4 @@ Electronics and Communication Engineering
 
 ## Live Demo
 
-[Open Quick Note Application](https://quick-note-application.onrender.com)
+[Open Quick Note Application](https://quick-note-application-q0x3.onrender.com)
