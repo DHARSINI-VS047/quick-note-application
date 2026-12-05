@@ -45,7 +45,6 @@ Electronics and Communication Engineering
 
 ![Quick Note Application](quick-note-app.png)
 
-## Live Demo
 
 ## Live Demo
 
